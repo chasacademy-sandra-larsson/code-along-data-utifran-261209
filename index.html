@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data utifrån</title>
+  </head>
+  <body>
+    <main>
+      <h1>Kaféets meny</h1>
+
+      <form id="product-form">
+        <label>
+          Namn
+          <input id="name" name="name" required />
+        </label>
+        <label>
+          Pris
+          <input id="price" name="price" type="number" min="0" required />
+        </label>
+        <button type="submit">Lägg till</button>
+      </form>
+
+      <p id="status" aria-live="polite"></p>
+      <ul id="menu"></ul>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

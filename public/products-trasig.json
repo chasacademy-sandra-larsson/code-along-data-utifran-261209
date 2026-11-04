@@ -1,0 +1,7 @@
+[
+  { "id": "kaffe", "name": "Kaffe", "price": 39, "category": "dryck" },
+  { "id": "latte", "name": "Latte", "price": "49 kr", "category": "dryck" },
+  { "id": "bulle", "title": "Kanelbulle", "price": 35, "category": "bröd" },
+  { "id": "macka", "name": "Ostmacka", "price": 59, "category": "snacks" },
+  null
+]
