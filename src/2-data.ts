@@ -7,6 +7,7 @@
 
 // 2. Type guards
 // TODO: skriv isRecord(value: unknown): value is Record<string, unknown>.
+//       Den svarar på frågan: är det här ett objekt som man kan läsa fält ur?
 // TODO: skriv isProduct(value: unknown): value is Product som kontrollerar alla fyra fält.
 //       category måste vara 'dryck', 'bröd' eller 'mat'.
 
