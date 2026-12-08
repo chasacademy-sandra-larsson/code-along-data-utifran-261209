@@ -11,6 +11,7 @@
 //
 // TODO: skriv isRecord(value: unknown): value is Record<string, unknown>.
 //       Den svarar på frågan: är det här ett objekt som man kan läsa fält ur?
+//       Det är en klassisk hjälpfunktion som finns i många TypeScript-projekt.
 //       Tips: typeof null är också 'object', så null måste uteslutas.
 // TODO: skriv const categories: readonly Category[] = ['dryck', 'bröd', 'mat'].
 //       Det är listan över tillåtna värden. readonly gör att ingen kan lägga till något i den.
@@ -23,7 +24,7 @@
 
 // 3. Gränsen
 // TODO: skriv parseProducts(data: unknown): Product[]. Kasta ett fel om data inte är en array.
-//       Vilken typ får data.filter(isProduct)?
+//       Vilken typ får data.filter((item) => isProduct(item))?
 
 // 4. Hämta, kontrollera, visa
 // TODO: skriv load(url) som visar "Laddar menyn...", hämtar ./products.json,
