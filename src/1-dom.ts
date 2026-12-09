@@ -69,8 +69,6 @@ form.addEventListener("submit", (event) => {
     }
     menu.append(renderProduct(product));
     form.reset();
-
-
 });
 
 
